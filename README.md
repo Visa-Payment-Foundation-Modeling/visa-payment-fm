@@ -85,6 +85,49 @@ The following selection follows the architectural archetypes in **Figure 4**, wi
 
 *Variant and overlap notes: TransactionGPT is listed under A2 for its 2D/3D variants; its 1D variant uses event-level encoding. LPM includes both an Independent variant for individual records and a Sequence variant with temporal modeling. LATTE appears under both C and D, as in Figure 4.*
 
+<details>
+<summary><strong>Technical details: training objectives, tokenization, and merchant embeddings (§3.4.2)</strong></summary>
+
+The following tables summarize the mechanisms described in **§3.4.2** of the survey. Training stages and model variants are distinguished where they use different signals.
+
+### Training objectives and downstream adaptation
+
+| Model | Prediction / reconstruction targets | Training objective | Downstream adaptation and reuse |
+| --- | --- | --- | --- |
+| [TransactionGPT](https://arxiv.org/abs/2511.08939) | Next-transaction time gap, amount, merchant identity, and merchant category code (MCC) | Squared error on log-transformed numerical targets and cross-entropy on categorical targets; supports joint downstream supervised losses and virtual-token projection regularization | Transaction generation, anomaly detection, and merchant-category prediction |
+| [TREASURE](https://arxiv.org/abs/2511.19693) | Next-transaction attributes and current-transaction network signals, including response codes and system flags; these outcome signals are targets rather than inputs | Gaussian negative log-likelihood (NLL) for log-transformed numerical targets, cross-entropy for low-cardinality categories, and InfoNCE with sampled negatives for high-cardinality targets | Standalone abnormal-behavior detection; user and merchant embeddings for recommendation |
+| [PRAGMA](https://arxiv.org/abs/2604.08649) | Masked tokens, entire events, and values associated with selected semantic field types | Masked reconstruction with cross-entropy and label smoothing, combining within-event, history, and profile context | Linear probes on frozen record-level embeddings or low-rank adaptation; evaluated on credit scoring, fraud detection, recommendation, and customer lifetime value |
+| [PANTHER](https://arxiv.org/abs/2510.10102) | Subsequent behavioral tokens; alignment of users with similar payment behavior | Autoregressive next-behavior prediction plus a contrastive objective for user representations | Cached profile embeddings combined with current context, recent behavior, and prediction-deviation features in a lightweight fraud detector |
+| [nuFormer](https://arxiv.org/abs/2507.23267) | Next tokens within and across transactions in concatenated histories | Autoregressive next-token pretraining; supervised Joint Fusion adaptation uses cross-entropy for binary classification | Final non-padding token state provides a user representation; Joint Fusion combines it with tabular features, with LoRA for memory-efficient Transformer adaptation |
+| [SeqLLM](https://arxiv.org/abs/2608.03063) | Behavior-to-text alignment and multi-event reasoning, followed by future-event prediction and merchant risk decisions | Alignment tasks precede task-prefixed supervised fine-tuning; autoregressive NLL is computed only on response tokens, followed by fine-tuning on labeled merchant risk examples | Joint model for merchant screening; pretrained behavior-token embeddings initialize a downstream fraud detector |
+| [Large Payments Model (LPM)](https://arxiv.org/abs/2611.15814) | Independent: masked fields, related field groups, and lifecycle-dependent outcomes. Sequence: current-transaction outcomes and next-event attributes | Independent: cross-entropy, mean-squared error, or focal loss according to target type and imbalance. Sequence: weighted dense supervision, withholding targets unavailable at the relevant decision point | Direct prediction, transaction and field embedding reuse, lightweight adaptation, and optional distillation |
+| [KumoRFM-2](https://arxiv.org/abs/2604.12596) | Query targets across databases and tasks, conditioned on labeled examples and time-consistent relational subgraphs | Task-conditioned target prediction, with pretraining progressing from single-table tasks to relational structures using synthetic and real-world data | In-context classification and regression; optional fine-tuning when task-specific data exceeds context capacity |
+
+### Transaction tokenization: shared goals and different units
+
+| Model | Tokenization unit and representation | Distinction and trade-off |
+| --- | --- | --- |
+| [PANTHER](https://arxiv.org/abs/2510.10102) | One behavioral token represents a combination of payment channel, discretized amount, merchant category, and risk level | Short sequences but a combinatorially growing vocabulary: about 2 million possible combinations, pruned to the 60,000 most frequent, covering over 96% of historical transactions; remaining combinations share an `[UNK]` token |
+| [SeqLLM](https://arxiv.org/abs/2608.03063) | Dedicated behavioral tokens represent individual field–value pairs; a residual projector maps their embeddings into the LLM semantic space | Events share field tokens and can express previously unseen combinations, trading combination-level vocabulary entries for multiple field-level tokens |
+| [PRAGMA](https://arxiv.org/abs/2604.08649) | Semantic keys, type-specific value tokens, and temporal coordinates; numerical buckets, categorical tokens, and subword-tokenized text | Separates field semantics, values, and time, supporting token-, event-, and semantic-type-level masking |
+| [nuFormer](https://arxiv.org/abs/2507.23267) | Specialized numerical and temporal tokens combined with subword-tokenized transaction descriptions | Represents structured attributes and text in compact per-transaction sequences; next-token learning captures dependencies within and across events |
+
+These approaches preserve transaction structure without verbose text serialization, while trading vocabulary size against sequence length and compositional generalization. TransactionGPT, TREASURE, and LPM instead construct continuous field or transaction representations, avoiding a discrete vocabulary entry for every complete transaction configuration; this does not preclude categorical ID embeddings.
+
+### Merchant identity: embedding storage and prediction cost
+
+| Aspect | TransactionGPT | TREASURE |
+| --- | --- | --- |
+| Merchant representation | Explicitly learned merchant-ID embeddings | Explicitly learned merchant-ID embeddings |
+| Scaling mechanism highlighted in the survey | **Compositional embeddings:** multiple hashes map a merchant ID to shared embedding entries, whose vectors are aggregated | **InfoNCE prediction:** sampled negatives are shared across transactions and time steps |
+| Main cost addressed | Embedding parameters and storage through parameter sharing | High-cardinality prediction cost, avoiding full-vocabulary logits at every training step |
+
+TransactionGPT's compositional embeddings are distinct from its **virtual tokens**, which compress information and connect the metadata, feature, and temporal stages in its 3D-FMT architecture. Embedding compression alone does not eliminate full-vocabulary prediction cost.
+
+The survey identifies parameter sharing as a possible complement to PANTHER-style vocabulary pruning: it can retain more distinct token IDs with fewer trainable parameters. Extending this principle to other tokenizers remains a research direction. PANTHER uses merchant categories, while nuFormer's main formulation uses amounts, dates, and descriptions rather than a dedicated merchant-ID embedding table; these representations differ from learning individual merchant identities.
+
+</details>
+
 **Generality requires careful interpretation.** Reuse across tasks within one institution, transfer across populations or time periods, adaptation to unfamiliar schemas, and prediction for unseen questions are distinct capabilities. Evidence for one does not establish all of them. General-purpose tabular or graph architectures are discussed for their relevance to payment modeling; inclusion does not establish deployment in payment systems.
 
 ## Challenges and Future Directions
