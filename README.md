@@ -71,19 +71,19 @@ The same payment event can be represented as a table row, an element in a behavi
 
 ## Representative Models
 
-The following selection offers entry points into the survey. Groupings describe technical roles and may overlap; they are not performance rankings. For the broader model inventory and source details, see **Tables 1–4** in the paper.
+The following selection follows the architectural archetypes in **Figure 4**, with an additional row for retrieval and agentic systems discussed in the text. Models may appear in more than one category; the groupings are not performance rankings. For the broader model inventory and source details, see **Tables 1–4** in the paper.
 
-| Modeling direction | Selected work | Focus |
+| Modeling archetype | Selected work | Focus |
 | --- | --- | --- |
-| Field- and time-aware modeling | [FATA-Trans](https://doi.org/10.1145/3583780.3614879), [PRAGMA](https://arxiv.org/abs/2604.08649), [Large Payments Model (LPM)](https://arxiv.org/abs/2611.15814) | Field-level interactions and temporal context for reusable transaction representations |
-| Transaction-native pretraining | [TransactionGPT](https://arxiv.org/abs/2511.08939), [TREASURE](https://arxiv.org/abs/2511.19693) | Transaction representations and autoregressive learning for reusable payment intelligence |
-| Tokenization-based sequence modeling | [nuFormer](https://arxiv.org/abs/2507.23267), [PANTHER](https://arxiv.org/abs/2510.10102) | Converting transaction attributes into token sequences for behavioral modeling |
-| Recurrent transaction representations | [TallierLTM](https://doi.org/10.1145/3604237.3626850) | GRU-based purchasing representations learned through next-event prediction and past reconstruction |
-| Sequence representation learning | [PDT](https://arxiv.org/abs/2306.01913), [MSDP](https://doi.org/10.1145/3583780.3614714) | Time-aware bipartite interactions and multi-scale behavioral distribution prediction |
-| Transaction–language alignment | [LATTE](https://arxiv.org/abs/2508.10021), [SeqLLM](https://arxiv.org/abs/2608.03063) | Connecting behavioral representations with textual embeddings or LLM interfaces |
-| Predictive question answering | [MINT](https://arxiv.org/abs/2608.14198) | Zero-shot prediction over transaction data |
-| In-context structured prediction | [TabPFN-3](https://arxiv.org/abs/2605.13986), [KumoRFM-2](https://arxiv.org/abs/2604.12596) | Prediction conditioned on labeled examples from tables or relational databases |
+| A1 · Event-encoded Sequence Modeling | [TREASURE](https://arxiv.org/abs/2511.19693), [TallierLTM](https://doi.org/10.1145/3604237.3626850) | Encoding each transaction as an event embedding, followed by Transformer or recurrent sequence modeling |
+| A2 · Hierarchical Transformer Model | [FATA-Trans](https://doi.org/10.1145/3583780.3614879), [PRAGMA](https://arxiv.org/abs/2604.08649), [TransactionGPT (2D/3D)](https://arxiv.org/abs/2511.08939), [Large Payments Model (LPM)](https://arxiv.org/abs/2611.15814) | Field-level attention within transactions and temporal modeling across transaction histories |
+| B · Tokenization-based Sequence Modeling | [nuFormer](https://arxiv.org/abs/2507.23267), [PANTHER](https://arxiv.org/abs/2510.10102) | Converting transaction attributes into discrete token sequences for causal behavioral modeling |
+| C · LLM-aligned Modeling | [LATTE](https://arxiv.org/abs/2508.10021), [SeqLLM](https://arxiv.org/abs/2608.03063), [MINT](https://arxiv.org/abs/2608.14198) | Aligning transaction or behavioral representations with textual embeddings or LLM interfaces |
+| D · Sequence Representation Learning | [PDT](https://arxiv.org/abs/2306.01913), [MSDP](https://doi.org/10.1145/3583780.3614714), [LATTE](https://arxiv.org/abs/2508.10021) | Learning entity or behavioral embeddings through paired-view alignment, contrastive learning, or future behavior-distribution prediction |
+| E · In-context Tabular Modeling | [TabPFN-3](https://arxiv.org/abs/2605.13986), [KumoRFM-2](https://arxiv.org/abs/2604.12596) | Prediction conditioned on labeled context from tables or relational databases, without parameter updates in the in-context inference procedure |
 | Retrieval and agentic systems | [SR-Fraud](https://arxiv.org/abs/2609.27287), [PersonaAgent](https://arxiv.org/abs/2611.08094) | Reflective fraud detection and refreshable behavioral memory for anomaly scoring |
+
+*Variant and overlap notes: TransactionGPT is listed under A2 for its 2D/3D variants; its 1D variant uses event-level encoding. LPM includes both an Independent variant for individual records and a Sequence variant with temporal modeling. LATTE appears under both C and D, as in Figure 4.*
 
 **Generality requires careful interpretation.** Reuse across tasks within one institution, transfer across populations or time periods, adaptation to unfamiliar schemas, and prediction for unseen questions are distinct capabilities. Evidence for one does not establish all of them. General-purpose tabular or graph architectures are discussed for their relevance to payment modeling; inclusion does not establish deployment in payment systems.
 
