@@ -75,11 +75,10 @@ The following selection offers entry points into the survey. Groupings describe 
 
 | Modeling direction | Selected work | Focus |
 | --- | --- | --- |
-| Field- and time-aware modeling | [FATA-Trans](https://doi.org/10.1145/3583780.3614879), [PRAGMA](https://arxiv.org/abs/2604.08649) | Structured transaction fields, temporal context, and contextual representation learning |
+| Field- and time-aware modeling | [FATA-Trans](https://doi.org/10.1145/3583780.3614879), [PRAGMA](https://arxiv.org/abs/2604.08649), [Large Payments Model (LPM)](https://arxiv.org/abs/2611.15814) | Field-level interactions and temporal context for reusable transaction representations |
 | Transaction-native pretraining | [TransactionGPT](https://arxiv.org/abs/2511.08939), [TREASURE](https://arxiv.org/abs/2511.19693) | Transaction representations and autoregressive learning for reusable payment intelligence |
-| Hierarchical transaction modeling | [Large Payments Model (LPM)](https://arxiv.org/abs/2611.15814) | Field-level masked reconstruction and temporal sequence modeling for reusable payment representations |
 | Tokenization-based sequence modeling | [nuFormer](https://arxiv.org/abs/2507.23267), [PANTHER](https://arxiv.org/abs/2510.10102) | Converting transaction attributes into token sequences for behavioral modeling |
-| Recurrent transaction representations | [TallierLTM](https://doi.org/10.1145/3604237.3626850) | Generative autoregression and purchasing representations from transaction histories |
+| Recurrent transaction representations | [TallierLTM](https://doi.org/10.1145/3604237.3626850) | GRU-based purchasing representations learned through next-event prediction and past reconstruction |
 | Sequence representation learning | [PDT](https://arxiv.org/abs/2306.01913), [MSDP](https://doi.org/10.1145/3583780.3614714) | Time-aware bipartite interactions and multi-scale behavioral distribution prediction |
 | Transaction–language alignment | [LATTE](https://arxiv.org/abs/2508.10021), [SeqLLM](https://arxiv.org/abs/2608.03063) | Connecting behavioral representations with textual embeddings or LLM interfaces |
 | Predictive question answering | [MINT](https://arxiv.org/abs/2608.14198) | Zero-shot prediction over transaction data |
