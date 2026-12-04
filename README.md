@@ -77,7 +77,7 @@ The following selection offers entry points into the survey. Groupings describe 
 | --- | --- | --- |
 | Field- and time-aware modeling | [FATA-Trans](https://doi.org/10.1145/3583780.3614879), [PRAGMA](https://arxiv.org/abs/2604.08649) | Structured transaction fields, temporal context, and contextual representation learning |
 | Transaction-native pretraining | [TransactionGPT](https://arxiv.org/abs/2511.08939), [TREASURE](https://arxiv.org/abs/2511.19693) | Transaction representations and autoregressive learning for reusable payment intelligence |
-| Structured payment pretraining | [Large Payments Model (LPM)](https://arxiv.org/abs/2611.15814) | JPMorgan Chase's field-level masked reconstruction and temporal sequence modeling for reusable payment representations |
+| Hierarchical transaction modeling | [Large Payments Model (LPM)](https://arxiv.org/abs/2611.15814) | Field-level masked reconstruction and temporal sequence modeling for reusable payment representations |
 | Tokenization-based sequence modeling | [nuFormer](https://arxiv.org/abs/2507.23267), [PANTHER](https://arxiv.org/abs/2510.10102) | Converting transaction attributes into token sequences for behavioral modeling |
 | Recurrent transaction representations | [TallierLTM](https://doi.org/10.1145/3604237.3626850) | Generative autoregression and purchasing representations from transaction histories |
 | Sequence representation learning | [PDT](https://arxiv.org/abs/2306.01913), [MSDP](https://doi.org/10.1145/3583780.3614714) | Time-aware bipartite interactions and multi-scale behavioral distribution prediction |
