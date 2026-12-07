@@ -1,5 +1,7 @@
 # Foundation Modeling for Payment Intelligence
 
+[Paper](https://arxiv.org/abs/2612.06555) · [PDF](https://arxiv.org/pdf/2612.06555) · [Figure gallery and downloads](FIGURES.md)
+
 **A survey of Payment Transaction Foundation Models (PTFMs) through a Data–Model–Task perspective.**
 
 [Taxonomy](#data-model-task-taxonomy) · [Representative Models](#representative-models) · [Research Directions](#challenges-and-future-directions) · [Citation](#citation)
@@ -26,6 +28,8 @@ The survey provides:
 
 ![Evolution of transaction foundation modeling from 2023 to 2026, organized by modeling archetype and publication type.](assets/timeline.png)
 
+[Download figure PDF](assets/timeline.pdf) · [All figures](FIGURES.md)
+
 *Figure 1 from the survey. The timeline distinguishes research papers from industry reports; full source mappings appear in Appendix Table 2.*
 
 ## Data-Model-Task Taxonomy
@@ -41,6 +45,8 @@ The same payment event can be represented as a table row, an element in a behavi
 
 ![Data–Model–Task taxonomy connecting transaction modalities, model families, representative methods, and downstream tasks.](assets/taxonomy.png)
 
+[Download figure PDF](assets/taxonomy.pdf) · [All figures](FIGURES.md)
+
 *Figure 3 from the survey. Connections are illustrative and many-to-many. Supporting architectures and task-specific baselines are included alongside foundation models.*
 
 ### Modeling approaches
@@ -54,6 +60,8 @@ The same payment event can be represented as a table row, an element in a behavi
 <summary><strong>View transaction foundation model architectures</strong></summary>
 
 ![Transaction foundation model architectures, including event encoding, hierarchical Transformers, tokenized sequences, LLM alignment, sequence representation learning, and in-context tabular prediction.](assets/architectures.png)
+
+[Download figure PDF](assets/architectures.pdf) · [All figures](FIGURES.md)
 
 *Figure 4 from the survey. Architectures differ in their input units, field encoding, sequence modeling, learning objectives, and integration with language models. Appendix Table 3 maps model abbreviations to publications.*
 
@@ -157,16 +165,20 @@ The survey identifies eight connected research areas:
 
 ## Repository Contents
 
-This repository contains an overview of the survey, selected references, and figures. The manuscript PDF is not currently hosted here. Training code, model checkpoints, and transaction datasets are not included.
+This repository contains an overview of the survey, selected references, and figures. The full manuscript is available on [arXiv](https://arxiv.org/abs/2612.06555). See the [figure gallery](FIGURES.md) for all six figures with embedded attribution, sharing PNGs, and vector PDFs with clickable links. Training code, model checkpoints, and transaction datasets are not included.
 
 ```text
 .
 ├── README.md
 ├── citation.bib
+├── FIGURES.md
 └── assets/
-    ├── timeline.png
-    ├── taxonomy.png
-    └── architectures.png
+    ├── timeline.{png,pdf}
+    ├── modalities.{png,pdf}
+    ├── taxonomy.{png,pdf}
+    ├── architectures.{png,pdf}
+    ├── graph-archetypes.{png,pdf}
+    └── modalities-connected.{png,pdf}
 ```
 
 ## Citation
@@ -180,8 +192,10 @@ If you find this survey useful, please cite the manuscript. A BibTeX entry is al
             and Yang, Wei and Xu, Zixiang and Zhao, Yue and Chen, Yuzhong
             and Cai, Yiwei},
   year   = {2026},
-  note   = {Survey manuscript},
-  url    = {https://github.com/Visa-Payment-Foundation-Modeling/visa-payment-fm}
+  eprint = {2612.06555},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url    = {https://arxiv.org/abs/2612.06555}
 }
 ```
 
