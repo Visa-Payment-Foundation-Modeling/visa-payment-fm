@@ -4,7 +4,7 @@
 
 **A survey of Payment Transaction Foundation Models (PTFMs) through a Data–Model–Task perspective.**
 
-[Taxonomy](#data-model-task-taxonomy) · [Representative Models](#representative-models) · [Research Directions](#challenges-and-future-directions) · [Citation](#citation)
+[Taxonomy](#data-model-task-taxonomy) · [Graph Archetypes](#graph-model-archetypes) · [Representative Models](#representative-models) · [Research Directions](#challenges-and-future-directions) · [Citation](#citation)
 
 **Yuehan Qin¹, Yingtong Dou², Chenxiao Yu¹, Jiate Li¹, Wei Yang¹, Zixiang Xu¹, Yue Zhao¹, Yuzhong Chen², Yiwei Cai²**
 
@@ -66,6 +66,14 @@ The same payment event can be represented as a table row, an element in a behavi
 *Figure 4 from the survey. Architectures differ in their input units, field encoding, sequence modeling, learning objectives, and integration with language models. Appendix Table 3 maps model abbreviations to publications.*
 
 </details>
+
+### Graph Model Archetypes
+
+[![Graph model archetypes: homogeneous transfer graphs, heterogeneous transaction graphs, multi-relational graphs, dynamic graphs, group and sub-network structures, and graph Transformer / text–graph integration.](assets/graph-archetypes.png)](assets/graph-archetypes.pdf)
+
+[Download figure PDF](assets/graph-archetypes.pdf) · [Download PNG](assets/graph-archetypes.png) · [All figures](FIGURES.md)
+
+*Six graph modeling archetypes for payment intelligence, illustrating how transaction networks capture entity relationships, temporal changes, and group-level patterns. See §3.2 of the survey for details.*
 
 ### Downstream tasks
 
