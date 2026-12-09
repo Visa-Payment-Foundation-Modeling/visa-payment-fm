@@ -56,8 +56,8 @@ The same payment event can be represented as a table row, an element in a behavi
 - **Graph-based models:** static, heterogeneous, multi-relational, dynamic, subgraph, and graph-Transformer formulations for transaction networks.
 - **Complementary methods:** autoencoders, tree ensembles, diffusion models, recurrent networks, and related temporal models for representation learning, prediction, and synthesis.
 
-<details>
-<summary><strong>View transaction foundation model architectures</strong></summary>
+<details open>
+<summary><strong>Transaction Foundation Model Architectures</strong></summary>
 
 ![Transaction foundation model architectures, including event encoding, hierarchical Transformers, tokenized sequences, LLM alignment, sequence representation learning, and in-context tabular prediction.](assets/architectures.png)
 
@@ -67,13 +67,17 @@ The same payment event can be represented as a table row, an element in a behavi
 
 </details>
 
-### Graph Model Archetypes
+<a id="graph-model-archetypes"></a>
+<details open>
+<summary><strong>Graph Model Archetypes</strong></summary>
 
 [![Graph model archetypes: homogeneous transfer graphs, heterogeneous transaction graphs, multi-relational graphs, dynamic graphs, group and sub-network structures, and graph Transformer / text–graph integration.](assets/graph-archetypes.png)](assets/graph-archetypes.pdf)
 
 [Download figure PDF](assets/graph-archetypes.pdf) · [Download PNG](assets/graph-archetypes.png) · [All figures](FIGURES.md)
 
 *Six graph modeling archetypes for payment intelligence, illustrating how transaction networks capture entity relationships, temporal changes, and group-level patterns. See §3.2 of the survey for details.*
+
+</details>
 
 ### Downstream tasks
 
