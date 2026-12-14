@@ -5,7 +5,7 @@ University of Southern California · Visa Research
 
 [Read the survey](https://arxiv.org/abs/2612.06555) · [Survey PDF](https://arxiv.org/pdf/2612.06555) · [Project website](https://github.com/Visa-Payment-Foundation-Modeling/visa-payment-fm)
 
-Each figure includes the survey title, affiliations, paper link, project URL, and a project QR code within the image. Download the PNG to share, or the vector PDF for zooming and clickable footer links. The two transaction-data layouts are provided separately.
+Each figure includes the survey title, affiliations, paper link, project URL, and a project QR code within the image. Download the PNG to share, or the vector PDF for zooming and clickable footer links.
 
 ## Figure 1 · Evolution toward Transaction Foundation Modeling (2023–2026)
 
@@ -36,9 +36,3 @@ Each figure includes the survey title, affiliations, paper link, project URL, an
 [![Figure 5 · Graph Modeling Archetypes for Payment Transactions](assets/graph-archetypes.png)](assets/graph-archetypes.pdf)
 
 [Download PNG](assets/graph-archetypes.png) · [Download PDF](assets/graph-archetypes.pdf)
-
-## Figure 2 · Payment Transaction Data (Connected View)
-
-[![Figure 2 · Payment Transaction Data (Connected View)](assets/modalities-connected.png)](assets/modalities-connected.pdf)
-
-[Download PNG](assets/modalities-connected.png) · [Download PDF](assets/modalities-connected.pdf)

@@ -177,7 +177,7 @@ The survey identifies eight connected research areas:
 
 ## Repository Contents
 
-This repository contains an overview of the survey, selected references, and figures. The full manuscript is available on [arXiv](https://arxiv.org/abs/2612.06555). See the [figure gallery](FIGURES.md) for all six figures with embedded attribution, sharing PNGs, and vector PDFs with clickable links. Training code, model checkpoints, and transaction datasets are not included.
+This repository contains an overview of the survey, selected references, and figures. The full manuscript is available on [arXiv](https://arxiv.org/abs/2612.06555). See the [figure gallery](FIGURES.md) for the five figures from the survey with embedded attribution, sharing PNGs, and vector PDFs with clickable links. Training code, model checkpoints, and transaction datasets are not included.
 
 ```text
 .
