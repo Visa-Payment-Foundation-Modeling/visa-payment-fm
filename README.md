@@ -26,7 +26,7 @@ The survey provides:
 - **A synthesis of the model landscape**, including the evolution of transaction foundation modeling from 2023 to 2026 and the boundaries of current generality.
 - **A research agenda** for transferable, efficient, adaptive, and trustworthy payment intelligence.
 
-![Evolution of transaction foundation modeling from 2023 to 2026, organized by modeling archetype and publication type.](assets/timeline.png)
+![Evolution of transaction foundation modeling from 2023 to 2026, organized by modeling archetype and publication type.](https://raw.githubusercontent.com/Visa-Payment-Foundation-Modeling/visa-payment-fm/b6bd5c2ed81f87d15fc79af9647c7040887c0456/assets/timeline.png)
 
 [Download figure PDF](assets/timeline.pdf) · [All figures](FIGURES.md)
 
@@ -43,7 +43,7 @@ The same payment event can be represented as a table row, an element in a behavi
 | **Textual / semantic** | Merchant descriptions, payment memos, receipts, invoices, external knowledge | Noisy or sparse text, semantic grounding, document layout, alignment with structured records |
 | **Graph / relational** | Customer–merchant graphs, account-transfer networks, device and entity relations, knowledge graphs | Heterogeneous relations, evolving topology, multi-hop dependencies, graph construction choices |
 
-![Data–Model–Task taxonomy connecting transaction modalities, model families, representative methods, and downstream tasks.](assets/taxonomy.png)
+![Data–Model–Task taxonomy connecting transaction modalities, model families, representative methods, and downstream tasks.](https://raw.githubusercontent.com/Visa-Payment-Foundation-Modeling/visa-payment-fm/b6bd5c2ed81f87d15fc79af9647c7040887c0456/assets/taxonomy.png)
 
 [Download figure PDF](assets/taxonomy.pdf) · [All figures](FIGURES.md)
 
@@ -59,7 +59,7 @@ The same payment event can be represented as a table row, an element in a behavi
 <details open>
 <summary><strong>Figure 4 · Transaction Foundation Model Archetypes</strong></summary>
 
-![Transaction foundation model architectures, including event encoding, hierarchical Transformers, tokenized sequences, LLM alignment, sequence representation learning, and in-context tabular prediction.](assets/architectures.png)
+![Transaction foundation model architectures, including event encoding, hierarchical Transformers, tokenized sequences, LLM alignment, sequence representation learning, and in-context tabular prediction.](https://raw.githubusercontent.com/Visa-Payment-Foundation-Modeling/visa-payment-fm/b6bd5c2ed81f87d15fc79af9647c7040887c0456/assets/architectures.png)
 
 [Download figure PDF](assets/architectures.pdf) · [All figures](FIGURES.md)
 
@@ -71,7 +71,7 @@ The same payment event can be represented as a table row, an element in a behavi
 <details open>
 <summary><strong>Figure 5 · Graph Modeling Archetypes for Payment Transactions</strong></summary>
 
-[![Graph model archetypes: homogeneous transfer graphs, heterogeneous transaction graphs, multi-relational graphs, dynamic graphs, group and sub-network structures, and graph Transformer / text–graph integration.](assets/graph-archetypes.png)](assets/graph-archetypes.pdf)
+[![Graph model archetypes: homogeneous transfer graphs, heterogeneous transaction graphs, multi-relational graphs, dynamic graphs, group and sub-network structures, and graph Transformer / text–graph integration.](https://raw.githubusercontent.com/Visa-Payment-Foundation-Modeling/visa-payment-fm/b6bd5c2ed81f87d15fc79af9647c7040887c0456/assets/graph-archetypes.png)](assets/graph-archetypes.pdf)
 
 [Download figure PDF](assets/graph-archetypes.pdf) · [Download PNG](assets/graph-archetypes.png) · [All figures](FIGURES.md)
 

@@ -9,30 +9,30 @@ Each figure includes the survey title, affiliations, paper link, project URL, an
 
 ## Figure 1 · Evolution toward Transaction Foundation Modeling (2023–2026)
 
-[![Figure 1 · Evolution toward Transaction Foundation Modeling (2023–2026)](assets/timeline.png)](assets/timeline.pdf)
+[![Figure 1 · Evolution toward Transaction Foundation Modeling (2023–2026)](https://raw.githubusercontent.com/Visa-Payment-Foundation-Modeling/visa-payment-fm/b6bd5c2ed81f87d15fc79af9647c7040887c0456/assets/timeline.png)](assets/timeline.pdf)
 
 [Download PNG](assets/timeline.png) · [Download PDF](assets/timeline.pdf)
 
 ## Figure 2 · Payment Transaction Data
 
-[![Figure 2 · Payment Transaction Data](assets/modalities.png)](assets/modalities.pdf)
+[![Figure 2 · Payment Transaction Data](https://raw.githubusercontent.com/Visa-Payment-Foundation-Modeling/visa-payment-fm/b6bd5c2ed81f87d15fc79af9647c7040887c0456/assets/modalities.png)](assets/modalities.pdf)
 
 [Download PNG](assets/modalities.png) · [Download PDF](assets/modalities.pdf)
 
 ## Figure 3 · Data–Model–Task Taxonomy for Payment Transaction Modeling
 
-[![Figure 3 · Data–Model–Task Taxonomy for Payment Transaction Modeling](assets/taxonomy.png)](assets/taxonomy.pdf)
+[![Figure 3 · Data–Model–Task Taxonomy for Payment Transaction Modeling](https://raw.githubusercontent.com/Visa-Payment-Foundation-Modeling/visa-payment-fm/b6bd5c2ed81f87d15fc79af9647c7040887c0456/assets/taxonomy.png)](assets/taxonomy.pdf)
 
 [Download PNG](assets/taxonomy.png) · [Download PDF](assets/taxonomy.pdf)
 
 ## Figure 4 · Transaction Foundation Model Archetypes
 
-[![Figure 4 · Transaction Foundation Model Archetypes](assets/architectures.png)](assets/architectures.pdf)
+[![Figure 4 · Transaction Foundation Model Archetypes](https://raw.githubusercontent.com/Visa-Payment-Foundation-Modeling/visa-payment-fm/b6bd5c2ed81f87d15fc79af9647c7040887c0456/assets/architectures.png)](assets/architectures.pdf)
 
 [Download PNG](assets/architectures.png) · [Download PDF](assets/architectures.pdf)
 
 ## Figure 5 · Graph Modeling Archetypes for Payment Transactions
 
-[![Figure 5 · Graph Modeling Archetypes for Payment Transactions](assets/graph-archetypes.png)](assets/graph-archetypes.pdf)
+[![Figure 5 · Graph Modeling Archetypes for Payment Transactions](https://raw.githubusercontent.com/Visa-Payment-Foundation-Modeling/visa-payment-fm/b6bd5c2ed81f87d15fc79af9647c7040887c0456/assets/graph-archetypes.png)](assets/graph-archetypes.pdf)
 
 [Download PNG](assets/graph-archetypes.png) · [Download PDF](assets/graph-archetypes.pdf)
