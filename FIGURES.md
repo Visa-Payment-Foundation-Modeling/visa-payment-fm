@@ -7,38 +7,38 @@ University of Southern California · Visa Research
 
 Each figure includes the survey title, affiliations, paper link, project URL, and a project QR code within the image. Download the PNG to share, or the vector PDF for zooming and clickable footer links. The two transaction-data layouts are provided separately.
 
-## Evolution Of Transaction Foundation Models
+## Figure 1 · Evolution toward Transaction Foundation Modeling (2023–2026)
 
-[![Evolution Of Transaction Foundation Models](assets/timeline.png)](assets/timeline.pdf)
+[![Figure 1 · Evolution toward Transaction Foundation Modeling (2023–2026)](assets/timeline.png)](assets/timeline.pdf)
 
 [Download PNG](assets/timeline.png) · [Download PDF](assets/timeline.pdf)
 
-## Transaction Data Modalities
+## Figure 2 · Payment Transaction Data
 
-[![Transaction Data Modalities](assets/modalities.png)](assets/modalities.pdf)
+[![Figure 2 · Payment Transaction Data](assets/modalities.png)](assets/modalities.pdf)
 
 [Download PNG](assets/modalities.png) · [Download PDF](assets/modalities.pdf)
 
-## Data-Model-Task Taxonomy
+## Figure 3 · Data–Model–Task Taxonomy for Payment Transaction Modeling
 
-[![Data-Model-Task Taxonomy](assets/taxonomy.png)](assets/taxonomy.pdf)
+[![Figure 3 · Data–Model–Task Taxonomy for Payment Transaction Modeling](assets/taxonomy.png)](assets/taxonomy.pdf)
 
 [Download PNG](assets/taxonomy.png) · [Download PDF](assets/taxonomy.pdf)
 
-## Transaction Foundation Model Archetypes
+## Figure 4 · Transaction Foundation Model Archetypes
 
-[![Transaction Foundation Model Archetypes](assets/architectures.png)](assets/architectures.pdf)
+[![Figure 4 · Transaction Foundation Model Archetypes](assets/architectures.png)](assets/architectures.pdf)
 
 [Download PNG](assets/architectures.png) · [Download PDF](assets/architectures.pdf)
 
-## Graph Model Archetypes
+## Figure 5 · Graph Modeling Archetypes for Payment Transactions
 
-[![Graph Model Archetypes](assets/graph-archetypes.png)](assets/graph-archetypes.pdf)
+[![Figure 5 · Graph Modeling Archetypes for Payment Transactions](assets/graph-archetypes.png)](assets/graph-archetypes.pdf)
 
 [Download PNG](assets/graph-archetypes.png) · [Download PDF](assets/graph-archetypes.pdf)
 
-## Transaction Data Modalities / Connected View
+## Figure 2 · Payment Transaction Data (Connected View)
 
-[![Transaction Data Modalities / Connected View](assets/modalities-connected.png)](assets/modalities-connected.pdf)
+[![Figure 2 · Payment Transaction Data (Connected View)](assets/modalities-connected.png)](assets/modalities-connected.pdf)
 
 [Download PNG](assets/modalities-connected.png) · [Download PDF](assets/modalities-connected.pdf)

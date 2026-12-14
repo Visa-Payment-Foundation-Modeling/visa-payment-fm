@@ -57,7 +57,7 @@ The same payment event can be represented as a table row, an element in a behavi
 - **Complementary methods:** autoencoders, tree ensembles, diffusion models, recurrent networks, and related temporal models for representation learning, prediction, and synthesis.
 
 <details open>
-<summary><strong>Transaction Foundation Model Architectures</strong></summary>
+<summary><strong>Figure 4 · Transaction Foundation Model Archetypes</strong></summary>
 
 ![Transaction foundation model architectures, including event encoding, hierarchical Transformers, tokenized sequences, LLM alignment, sequence representation learning, and in-context tabular prediction.](assets/architectures.png)
 
@@ -69,7 +69,7 @@ The same payment event can be represented as a table row, an element in a behavi
 
 <a id="graph-model-archetypes"></a>
 <details open>
-<summary><strong>Graph Model Archetypes</strong></summary>
+<summary><strong>Figure 5 · Graph Modeling Archetypes for Payment Transactions</strong></summary>
 
 [![Graph model archetypes: homogeneous transfer graphs, heterogeneous transaction graphs, multi-relational graphs, dynamic graphs, group and sub-network structures, and graph Transformer / text–graph integration.](assets/graph-archetypes.png)](assets/graph-archetypes.pdf)
 
